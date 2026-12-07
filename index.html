@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Job Application Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🎯 Job Application Tracker</h1>
+      <p>Organize and track your software engineering job applications in real time.</p>
+    </header>
+
+    <section class="stats">
+      <div class="stat-card">
+        <span id="total-count">0</span>
+        <p>Total Applied</p>
+      </div>
+      <div class="stat-card">
+        <span id="interview-count">0</span>
+        <p>Interviews</p>
+      </div>
+      <div class="stat-card">
+        <span id="offer-count">0</span>
+        <p>Offers</p>
+      </div>
+    </section>
+
+    <form id="job-form" class="job-form">
+      <input type="text" id="company" placeholder="Company Name (e.g., Stripe)" required />
+      <input type="text" id="role" placeholder="Role (e.g., Junior Software Engineer)" required />
+      <select id="model">
+        <option value="Remote">Remote</option>
+        <option value="Hybrid">Hybrid</option>
+        <option value="On-Site">On-Site</option>
+      </select>
+      <select id="status">
+        <option value="Applied">Applied</option>
+        <option value="Interview">Interview</option>
+        <option value="Technical Test">Technical Test</option>
+        <option value="Offer">Offer</option>
+        <option value="Rejected">Rejected</option>
+      </select>
+      <button type="submit">+ Add Application</button>
+    </form>
+
+    <div class="filter-bar">
+      <label for="filter-status">Filter by Status:</label>
+      <select id="filter-status">
+        <option value="All">All</option>
+        <option value="Applied">Applied</option>
+        <option value="Interview">Interview</option>
+        <option value="Technical Test">Technical Test</option>
+        <option value="Offer">Offer</option>
+        <option value="Rejected">Rejected</option>
+      </select>
+    </div>
+
+    <div id="job-list" class="job-list"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
